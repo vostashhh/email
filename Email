@@ -1,0 +1,227 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кэшбэк за покупки</title>
+    <style type="text/css">
+        /* General styles */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f5f6f7;
+            font-family: 'Roboto', Arial, sans-serif;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+
+        .content {
+            padding: 20px;
+            max-width: 536px;
+            margin: 0 auto;
+        }
+
+        .text {
+            font-size: 17px;
+            line-height: 24px;
+            color: #333333;
+            margin: 8px 0;
+        }
+
+        .title {
+            font-size: 24px;
+            line-height: 32px;
+            font-weight: 600;
+            color: #333333;
+            margin: 16px 0 8px;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            line-height: 28px;
+            font-weight: 600;
+            color: #333333;
+            margin: 12px 0 8px;
+        }
+
+        .small {
+            font-size: 12px;
+            line-height: 20px;
+            color: #999999;
+        }
+
+        .link {
+            color: #336fee;
+            text-decoration: none;
+            font-weight: normal;
+        }
+
+        .divider {
+            height: 1px;
+            background-color: #e0e0e0;
+            margin: 24px 0;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #ecf1f7;
+            color: #336fee;
+            font-size: 17px;
+            line-height: 24px;
+            font-weight: normal;
+            padding: 16px 36px;
+            border-radius: 4px;
+            text-decoration: none;
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        .button-accent {
+            background-color: #ffdd2d;
+            color: #333333;
+        }
+
+        .image {
+            width: 100%;
+            max-width: 536px;
+            display: block;
+        }
+
+        .list-item {
+            padding: 4px 0;
+            line-height: 24px;
+        }
+
+        .bullet {
+            color: #ffdd2d;
+            font-size: 32px;
+            vertical-align: top;
+            padding-top: 2px;
+        }
+
+        /* Adaptive interface */
+        @media only screen and (max-width: 600px) {
+            .content {
+                padding: 16px;
+            }
+            .title {
+                font-size: 20px;
+                line-height: 28px;
+            }
+            .subtitle {
+                font-size: 18px;
+                line-height: 24px;
+            }
+        }
+
+        /* Dark mode */
+        @media (prefers-color-scheme: dark) {
+            body, .container {
+                background-color: #1a1a1a;
+            }
+            .content {
+                background-color: #2a2a2a;
+            }
+            .text, .title, .subtitle {
+                color: #ffffff;
+            }
+            .link {
+                color: #6eaaff;
+            }
+            .small {
+                color: #aaaaaa;
+            }
+            .divider {
+                background-color: #444444;
+            }
+            .button {
+                background-color: #3c4149;
+                color: #6eaaff;
+            }
+            .button-accent {
+                background-color: #ffdd2d;
+                color: #000000;
+            }
+        }
+    </style>
+</head>
+<body style="margin:0;padding:0;background-color:#f5f6f7;">
+    <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+            <td align="center">
+                <!-- Основной контейнер -->
+                <table class="container" cellpadding="0" cellspacing="0" border="0" width="100%" style="max-width:600px;">
+                    <tr>
+                        <td class="content">
+                            <!-- Заголовок -->
+                            <h1 class="title" align="center">Кэшбэк за покупки</h1>
+                            
+                            <!-- Текст над кнопкой - блок обновлён согласно ТЗ -->
+                            <p class="text">
+                                Напоминаем, что с картой Т-Банка вы можете получать кэшбэк
+                                за повседневные покупки. Оплачивайте кафе, такси, подписки и
+                                супермаркеты — часть суммы вернется на счет автоматически.
+                            </p>
+
+                            <!-- Список преимуществ -->
+                            <h2 class="subtitle">Ваши преимущества:</h2>
+
+                            <table class="list-item" cellpadding="0" cellspacing="0" width="100%">
+                                <tr>
+                                    <td width="24" class="bullet">&bull;</td>
+                                    <td class="text">
+                                        Бесплатные переводы между счетами
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="24" class="bullet">&bull;</td>
+                                    <td class="text">
+                                        До 30% кэшбэка у партнеров банка
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="24" class="bullet">&bull;</td>
+                                    <td class="text">
+                                        Удобное управление картой в приложении
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Текст перед кнопкой -->
+                            <p class="text">
+                                Если вы давно не заходили в приложение, проверьте новые
+                                персональные предложения. Мы регулярно обновляем категории
+                                повышенного кэшбэка и добавляем специальные акции для клиентов,
+                                чтобы пользоваться сервисом было еще удобнее.
+                            </p>
+
+                            <!-- Акцентная кнопка -->
+                            <div align="center" style="margin:24px 0;">
+                                <a href="#" class="button button-accent">
+                                    Перейти в приложение
+                                </a>
+                            </div>
+
+                            <!-- Разделитель -->
+                            <div class="divider"></div>
+
+                            <!-- Футер -->
+                            <p class="small" style="text-align:center; margin-top:16px;">
+                                Вы получили это письмо, потому что пользуетесь продуктами Т-Банка
+                            </p>
+
+                        </td>
+                    </tr>
+                </table>
+
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
